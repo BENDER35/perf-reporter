@@ -1,0 +1,26 @@
+# perf-reporter
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.DS_Store
+Thumbs.db
+build/
+dist/
+*.spec
+*.egg-info/
+.eggs/
+.venv/
+venv/
+# local config (never commit secrets)
+config.json
+.perf-reporter/
+# packaging artifacts
+*.deb
+*.rpm
+*.zip
+*.tar.gz
+*.pkg
+*.exe
+*.msi
